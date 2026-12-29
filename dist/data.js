@@ -1,6 +1,6 @@
 // Edit this file to update the portfolio. Add image paths when photos are ready.
 const profileData = {
-  profilePhoto: null,
+  profilePhoto: 'assets/raymond.jpg',
   projects: [{
     id: 'procrastination-deterrent',
     title: 'Wet Reminder',
@@ -29,7 +29,7 @@ const profileData = {
       "team": "IDEAS Experimentation Team",
       "location": "Redmond, Washington",
       "art": "microsoft",
-      "coverImage": "assets/microsoft/campus.webp",
+      "logo": "assets/logos/microsoft.png",
       "stories": [
         { file: "campus.webp", alt: "Outside the Microsoft office in Redmond." },
         { file: "coconut-water.webp", alt: "Me and my stash of coconut water." },
@@ -56,7 +56,11 @@ const profileData = {
       "team": "Quasar Team",
       "location": "Vancouver, BC",
       "art": "geotab",
-      "coverImage": null,
+      "logo": "assets/logos/geotab.svg",
+      "stories": [
+        { file: "team-escape.jpg", alt: "Geotab team at an escape room." },
+        { file: "team-group.jpg", alt: "Group photo with the Geotab team." }
+      ],
       "bullets": [
         "Reduced worst-case cold-cache latency for 3-day accident searches from 8+ minutes with timeouts to 69 seconds using PostgreSQL optimization, Geohash filtering, date buffering, and Mercator projection adjustments.",
         "Contributed to Geohash-based backend indexing that expanded searchable telemetry records from 50,000 to millions, supporting accident investigations filtered by geographic bounding boxes and time windows.",

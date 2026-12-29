@@ -27,15 +27,14 @@ document.getElementById('skills-count').textContent = skills.length;
 
 highlightList.innerHTML = experience.map(job => `<button type="button" class="highlight" data-highlight="${job.art}" aria-haspopup="dialog" aria-label="${job.company} ${job.stories?.length ? 'stories' : 'experience'}">
   <span class="highlight-ring"><span class="highlight-inner">
-    ${job.coverImage ? `<img class="highlight-cover-image" src="${job.coverImage}" alt="">` : ''}
-    <span class="highlight-symbol" aria-hidden="true">${job.company[0]}</span>
+    <img class="highlight-logo" src="${job.logo}" alt="">
   </span></span>
   <span class="highlight-label">${job.company}</span>
 </button>`).join('');
 projectGrid.innerHTML = projects.map(project => `<button type="button" class="project-card" data-project="${project.id}" aria-label="Open ${project.title} post">${art(project.art, project.slides[0]?.image, project.slides[0]?.alt || '')}${project.slides.length > 1 ? `<span class="multi-slide-badge" aria-hidden="true">▧ ${project.slides.length}</span>` : ''}<span class="project-info"><strong>${project.title}</strong><small>${project.year}</small></span><small>${project.type}</small></button>`).join('');
 document.querySelectorAll('.project-card img, .highlight-cover-image').forEach(photo => photo.addEventListener('error', () => photo.remove(), {once: true}));
-experienceGrid.innerHTML = experience.map(job => `<button type="button" class="experience-card ${job.art}" data-experience="${job.art}" aria-haspopup="dialog">
-  <strong>${job.company}</strong>
+experienceGrid.innerHTML = experience.map(job => `<button type="button" class="experience-card ${job.art}" data-experience="${job.art}" aria-haspopup="dialog" aria-label="View ${job.company} experience">
+  <img class="company-logo" src="${job.logo}" alt="${job.company}">
 </button>`).join('');
 skillsGrid.innerHTML = skills.map(group => `<section class="skill-group"><h3>${group.name}</h3><div class="skill-tags">${group.items.map(item => `<span>${item}</span>`).join('')}</div></section>`).join('');
 

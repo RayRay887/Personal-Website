@@ -156,3 +156,104 @@ body.dialog-open{overflow:hidden}
   .post-media { flex: 0 0 min(100vw, 42svh); min-height: 0; }
   .post-copy { flex: 1; min-height: 0; }
 }
+
+/* Profile proportions and company branding. */
+.profile-page {
+  max-width: 1120px;
+  padding: 40px 32px 72px;
+}
+.profile-header {
+  grid-template-columns: 224px minmax(0, 1fr);
+  gap: 40px;
+  padding: 0 0 32px;
+}
+.profile-photo {
+  width: 202px;
+  height: 202px;
+  border-width: 6px;
+}
+.profile-image {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 18%;
+}
+.profile-title-row h1 { font-size: 34px; margin-right: 12px; }
+.profile-button { padding: 10px 18px; font-size: 14px; }
+.profile-stats { margin: 20px 0 18px; font-size: 15px; gap: 28px; }
+.profile-stats strong { font-size: 18px; }
+.profile-bio { font-size: 16px; line-height: 1.6; max-width: 610px; }
+.profile-bio > strong { font-size: 17px; }
+.profile-bio p { margin: 7px 0; }
+.profile-bio a { font-size: 14px; margin-top: 6px; }
+.highlights { padding-bottom: 28px; }
+.highlight-list { gap: 18px; }
+.highlight { flex-basis: 108px; gap: 9px; }
+.highlight-ring { width: 100px; height: 100px; padding: 3px; }
+.highlight .highlight-inner {
+  border-width: 4px;
+  background: white;
+}
+.highlight-logo { width: 70%; height: auto; max-height: 70%; object-fit: contain; }
+.highlight[data-highlight="microsoft"] .highlight-logo { width: 76%; }
+.highlight-label { font-size: 14px; font-weight: 600; }
+.tabs { min-height: 60px; gap: 56px; }
+.tabs button { font-size: 14px; padding-block: 17px; gap: 9px; }
+.tab-panel { padding-top: 24px; }
+.project-grid { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 24px; }
+.project-card .project-art { border-radius: 12px; }
+.project-info { padding: 15px 2px 6px; }
+.project-info strong { font-size: 21px; font-weight: 650; }
+.project-info small, .project-card > small { font-size: 14px; }
+.project-card > small { padding-left: 2px; }
+.experience-grid { gap: 24px; }
+.experience-card { min-height: 212px; border-radius: 12px; padding: 32px; }
+.company-logo { width: min(70%, 230px); height: 60px; object-fit: contain; }
+.experience-card.geotab .company-logo { width: min(78%, 250px); }
+.footer { max-width: 1120px; padding-inline: 32px; font-size: 12px; }
+@media (max-width: 760px) {
+  .profile-header { grid-template-columns: 165px minmax(0,1fr); gap: 24px; }
+  .profile-photo { width: 154px; height: 154px; }
+  .profile-title-row h1 { font-size: 28px; }
+  .profile-bio { font-size: 15px; }
+  .tabs { gap: 30px; }
+}
+@media (max-width: 600px) {
+  .profile-page { padding: 26px 20px 48px; }
+  .profile-header { grid-template-columns: 112px minmax(0,1fr); gap: 20px 16px; padding-bottom: 24px; }
+  .profile-photo { width: 108px; height: 108px; border-width: 4px; margin: 0; }
+  .profile-title-row { gap: 8px; align-self: center; }
+  .profile-title-row h1 { font-size: 26px; margin: 0 0 4px; }
+  .profile-button { font-size: 13px; padding: 9px 14px; }
+  .profile-stats { margin: 0; padding: 13px 0; gap: 14px; font-size: 13px; }
+  .profile-stats strong { font-size: 19px; line-height: 1.5; }
+  .profile-bio { font-size: 15px; }
+  .profile-bio > strong { font-size: 17px; }
+  .highlight { flex-basis: 90px; }
+  .highlight-ring { width: 82px; height: 82px; }
+  .highlight-label { font-size: 13px; }
+  .highlight-list { gap: 14px; }
+  .highlights { padding-bottom: 22px; }
+  .tabs { gap: 0; min-height: 53px; }
+  .tabs button { font-size: 12px; padding-block: 15px; gap: 5px; }
+  .project-grid { grid-template-columns: minmax(0,1fr); gap: 24px; }
+  .tab-panel { padding-top: 20px; }
+  .project-info { display: flex; padding-top: 13px; }
+  .project-info strong { font-size: 20px; }
+  .project-info small, .project-card > small { font-size: 13px; }
+  .experience-grid { grid-template-columns: minmax(0,1fr); gap: 14px; }
+  .experience-card { min-height: 164px; padding: 24px; }
+  .company-logo { width: min(64%, 220px); height: 54px; }
+  .footer { padding-inline: 20px; }
+}
+
+.highlight[data-highlight] .highlight-inner { background: #fff; }
+.highlight[data-highlight="microsoft"] .highlight-logo {
+  width: 54%;
+  height: 54%;
+  max-height: none;
+  object-fit: cover;
+  object-position: left center;
+}
+.highlight[data-highlight="geotab"] .highlight-logo { width: 80%; }
