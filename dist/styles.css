@@ -129,19 +129,7 @@ body.dialog-open{overflow:hidden}
 #reel-close { font-size: 28px; }
 #reel-next, #reel-prev { position: absolute; top: 74px; bottom: 0; width: 65%; right: 0; }
 #reel-prev { left: 0; width: 35%; }
-#reel-caption {
-  pointer-events: none;
-  position: absolute;
-  bottom: 0;
-  width: 100%;
-  text-align: center;
-  margin: 0;
-  padding: 68px 8px 32px;
-  font-size: clamp(13px, 3.6vw, 16px);
-  font-weight: 600;
-  background: linear-gradient(transparent, #000d);
-  text-shadow: 0 1px 4px #000;
-}
+
 @media (max-width: 600px) {
   #reel { width: 100vw; height: 100dvh; max-width: none; max-height: none; border-radius: 0; }
   .project-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
@@ -157,4 +145,14 @@ body.dialog-open{overflow:hidden}
 .video-poster { background: #111; }
 #reel-media img, #reel-media video { display: block; }
 
-#reel-caption { text-wrap: balance; }
+
+
+.post-shell { min-height: 0; }
+.post-copy { min-height: 0; overflow: hidden; }
+.post-top { flex-shrink: 0; }
+.post-scroll { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; }
+@media (max-width: 600px) {
+  .post-shell { display: flex; flex-direction: column; overflow: hidden; }
+  .post-media { flex: 0 0 min(100vw, 42svh); min-height: 0; }
+  .post-copy { flex: 1; min-height: 0; }
+}

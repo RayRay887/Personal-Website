@@ -108,18 +108,17 @@ function showStory(index) {
   const src = 'assets/' + currentJob.art + '/' + slide.file;
   const isVideo = slide.file.endsWith('.mp4');
   const asset = document.createElement(isVideo ? 'video' : 'img');
-  asset.setAttribute('aria-hidden', 'true');
+  if (isVideo) asset.setAttribute('aria-label', slide.alt || 'Microsoft story video');
   if (isVideo) {
     asset.muted = true;
     asset.playsInline = true;
     asset.onended = () => { if (asset.isConnected) showStory(index + 1); };
   } else {
-    asset.alt = '';
+    asset.alt = slide.alt || '';
   }
   asset.src = src;
   media.replaceChildren(asset);
   media.style.backgroundImage = isVideo ? 'none' : 'url("' + src + '")';
-  document.getElementById('reel-caption').textContent = slide.caption;
   previous.disabled = index === 0;
   next.setAttribute('aria-label', index === currentJob.stories.length - 1 ? 'Finish story' : 'Next story');
   Array.from(progress.children).forEach((bar, i) => {
@@ -213,6 +212,7 @@ function openProject(id) {
   document.getElementById('post-links').innerHTML = (activeProject.links || []).map(link => `<a href="${link.url}" target="_blank" rel="noopener noreferrer">${link.label}</a>`).join('');
   renderPostSlide();
   if (!postDialog.open) postDialog.showModal();
+  document.querySelector('.post-scroll').scrollTop = 0;
   document.body.classList.add('dialog-open');
 }
 projectGrid.addEventListener('click', event => { const card = event.target.closest('[data-project]'); if (card) openProject(card.dataset.project); });
@@ -221,7 +221,11 @@ document.getElementById('post-prev').addEventListener('click', () => goToPostSli
 document.getElementById('post-next').addEventListener('click', () => goToPostSlide(postIndex + 1));
 document.getElementById('post-dots').addEventListener('click', event => { const dot = event.target.closest('[data-slide]'); if (dot) goToPostSlide(Number(dot.dataset.slide)); });
 document.addEventListener('keydown', event => { if (!postDialog.open) return; if (event.key === 'ArrowRight') goToPostSlide(postIndex + 1); if (event.key === 'ArrowLeft') goToPostSlide(postIndex - 1); });
-postDialog.addEventListener('close', () => { activeProject = null; if (!jobDialog.open) document.body.classList.remove('dialog-open'); });
+postDialog.addEventListener('close', () => {
+  document.getElementById('carousel-stage').replaceChildren();
+  activeProject = null;
+  if (!jobDialog.open && !reel.open) document.body.classList.remove('dialog-open');
+});
 let swipeStart = null;
 postMedia.addEventListener('pointerdown', event => { swipeStart = { x: event.clientX, y: event.clientY }; });
 postMedia.addEventListener('pointerup', event => { if (!swipeStart) return; const dx = event.clientX - swipeStart.x; const dy = event.clientY - swipeStart.y; if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.2) goToPostSlide(postIndex + (dx < 0 ? 1 : -1)); swipeStart = null; });

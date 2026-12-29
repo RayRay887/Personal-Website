@@ -31,14 +31,13 @@ const profileData = {
       "art": "microsoft",
       "coverImage": "assets/microsoft/campus.webp",
       "stories": [
-        { file: "campus.webp", caption: "Outside the Microsoft office in Redmond." },
-        { file: "coconut-water.webp", caption: "Me and my stash of coconut water." },
-        { file: "desk.webp", caption: "Back at my desk with another carton." },
-        { file: "market.webp", caption: "A sunny afternoon at Pike Place Market." },
-        { file: "baseball.webp", caption: "A home run at the ballpark." },
-        { file: "fireworks.mp4", caption: "Fireworks over the water." },
-        { file: "mountain.webp", caption: "A sunny day up in the mountains." },
-        { file: "flight.mp4", caption: "The skyline from the window seat." }
+        { file: "campus.webp", alt: "Outside the Microsoft office in Redmond." },
+        { file: "coconut-water.webp", alt: "Me and my stash of coconut water." },
+        { file: "market.webp", alt: "A sunny afternoon at Pike Place Market." },
+        { file: "baseball.webp", alt: "A home run at the ballpark." },
+        { file: "fireworks.mp4", alt: "Fireworks over the water." },
+        { file: "mountain.webp", alt: "A sunny day up in the mountains." },
+        { file: "flight.mp4", alt: "The skyline from the window seat." }
       ],
       "bullets": [
         "Built A/B testing scorecards with the data science team to evaluate experiment outcomes and inform release decisions across Microsoft 365 applications, Office for the web, and the Microsoft Copilot app.",
