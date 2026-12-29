@@ -19,6 +19,13 @@ if (profileData.profilePhoto) {
   photo.hidden = false;
   photo.onerror = () => { photo.hidden = true; };
   document.querySelector('.profile-photo').setAttribute('aria-label', 'Photo of Raymond Li');
+  document.querySelectorAll('.post-avatar').forEach(avatar => {
+    const thumbnail = photo.cloneNode();
+    thumbnail.removeAttribute('id');
+    thumbnail.className = 'post-profile-image';
+    thumbnail.alt = '';
+    avatar.replaceChildren(thumbnail);
+  });
 }
 document.getElementById('project-count').textContent = projects.length;
 document.getElementById('project-count-label').textContent = projects.length === 1 ? 'project' : 'projects';

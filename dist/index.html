@@ -21,9 +21,20 @@
     <section class="profile-header" aria-labelledby="profile-name">
       <div class="profile-photo" role="img" aria-label="Profile photo placeholder"><img class="profile-image" id="profile-image" alt="Raymond Li" hidden></div>
       <div class="profile-main">
-        <div class="profile-title-row"><h1 id="profile-name">raymond.li</h1><a class="profile-button primary" href="mailto:raym.nd.li8@gmail.com">Email</a><a class="profile-button" href="https://github.com/RayRay887" target="_blank" rel="noopener noreferrer">GitHub</a></div>
-        <div class="profile-stats" aria-label="Portfolio summary"><span><strong id="project-count">1</strong> <span id="project-count-label">project</span></span><span><strong id="experience-count">2</strong> internships</span><span><strong id="skills-count">6</strong> skill areas</span></div>
-        <div class="profile-bio"><strong>Raymond Li</strong><p>I'm a computer science student at UBC, graduating in 2028. I've worked on experimentation tools at Microsoft, fleet software at Geotab, and a water gun that detects doomscrolling.</p><a href="https://www.linkedin.com/in/raymond-li-b46671206/" target="_blank" rel="noopener noreferrer">LinkedIn profile</a></div>
+        <div class="profile-title-row"><h1 id="profile-name">raymond.li</h1></div>
+        <div class="profile-bio"><strong>Raymond Li</strong>
+          <p>I'm a computer science student at UBC, graduating in 2028. I've worked on experimentation tools at Microsoft and fleet software at Geotab. Outside of that, I'm working on various AI-driven side projects.</p>
+        </div>
+        <div class="profile-actions">
+          <a class="profile-button primary" href="mailto:raym.nd.li8@gmail.com">Email</a>
+          <a class="profile-button" href="https://github.com/RayRay887" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a class="profile-button" href="https://www.linkedin.com/in/raymond-li-b46671206/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+        <div class="profile-stats" aria-label="Portfolio summary">
+          <span><strong id="project-count">1</strong> <span id="project-count-label">project</span></span>
+          <span><strong id="experience-count">2</strong> internships</span>
+          <span><strong id="skills-count">6</strong> skill areas</span>
+        </div>
       </div>
     </section>
 
@@ -39,7 +50,7 @@
       <div class="tab-panel" role="tabpanel" id="tab-projects" aria-labelledby="projects-tab"><div class="project-grid" id="project-grid"></div></div>
       <div class="tab-panel" role="tabpanel" id="tab-experience" aria-labelledby="experience-tab" hidden><div class="experience-grid" id="experience-grid"></div></div>
       <div class="tab-panel" role="tabpanel" id="tab-skills" aria-labelledby="skills-tab" hidden><div class="skills-grid" id="skills-grid"></div></div>
-      <div class="tab-panel" role="tabpanel" id="tab-about" aria-labelledby="about-tab" hidden><div class="about-panel">
+      <div class="tab-panel" role="tabpanel" id="tab-about" aria-labelledby="about-tab" hidden><div class="about-panel"><span class="ubc-crest" role="img" aria-label="University of British Columbia crest"></span>
         <div><h2>University of British Columbia</h2>
           <p>BSc in Computer Science &middot; Expected May 2028</p>
           <p>Vancouver, BC</p>
@@ -61,8 +72,8 @@
           <button id="reel-close" type="button" aria-label="Close story">&times;</button>
         </div>
       </header>
-      <button type="button" id="reel-prev" aria-label="Previous story"></button>
-      <button type="button" id="reel-next" aria-label="Next story"></button>
+      <button type="button" id="reel-prev" aria-label="Previous story"><span aria-hidden="true">&#8249;</span></button>
+      <button type="button" id="reel-next" aria-label="Next story"><span aria-hidden="true">&#8250;</span></button>
     </div>
   </dialog>
 
