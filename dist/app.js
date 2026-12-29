@@ -30,7 +30,7 @@ if (profileData.profilePhoto) {
 document.getElementById('project-count').textContent = projects.length;
 document.getElementById('project-count-label').textContent = projects.length === 1 ? 'project' : 'projects';
 document.getElementById('experience-count').textContent = experience.length;
-document.getElementById('skills-count').textContent = skills.length;
+document.getElementById('skills-count').textContent = skills.reduce((total, group) => total + group.items.length, 0);
 
 highlightList.innerHTML = experience.map(job => `<button type="button" class="highlight" data-highlight="${job.art}" aria-haspopup="dialog" aria-label="${job.company} ${job.stories?.length ? 'stories' : 'experience'}">
   <span class="highlight-ring"><span class="highlight-inner">
