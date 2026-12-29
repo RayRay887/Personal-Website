@@ -2,7 +2,7 @@
 
 The finished site lives in `dist/`. Open `dist/index.html` locally to preview it. It uses plain HTML, CSS, and JavaScript; no build step or dependency installation is needed.
 
-The current content comes from Raymond's updated resume. The only project post is Procrastination Deterrent, submitted to Devpost as Wet Reminder, with its YouTube demo embedded in the post.
+The Wet Reminder post uses a local demo cover and loads the embedded video on play.
 
 For GitHub Pages, the included workflow deploys `dist/` whenever `main` is pushed. After the repository is connected, set **Settings → Pages → Build and deployment → Source** to **GitHub Actions**.
 
@@ -11,7 +11,7 @@ For GitHub Pages, the included workflow deploys `dist/` whenever `main` is pushe
 1. Put optimized JPG, PNG, or WebP files in `dist/assets/`.
 2. Edit `dist/data.js`:
    - Set `profilePhoto` to a path such as `assets/raymond.webp`.
-   - Set a highlight's `coverImage` to its cover photo path. To use a photo on a highlight story slide, set that slide's `image` path.
+   - In an experience entry, set coverImage and add stories with file and caption fields. Media paths are relative to dist/assets/microsoft/ or dist/assets/geotab/.
    - Set a project slide's `image` path and update its `alt` text. A `videoId` slide embeds a YouTube video.
 3. Keep `image: null` for any slide that should use the illustrated fallback.
 

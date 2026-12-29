@@ -3,7 +3,7 @@ const profileData = {
   profilePhoto: null,
   projects: [{
     id: 'procrastination-deterrent',
-    title: 'Procrastination Deterrent',
+    title: 'Wet Reminder',
     year: '2026',
     type: 'Computer vision · Hardware',
     art: 'water',
@@ -18,21 +18,56 @@ const profileData = {
       { label: 'Watch on YouTube', url: 'https://www.youtube.com/watch?v=4QHpOPoJ-Qw' }
     ],
     slides: [
-      { videoId: '4QHpOPoJ-Qw', alt: 'Wet Reminder project demo video', style: 'water-cover', label: 'Demo', title: 'A water gun for doomscrolling', detail: 'Watch the project in action.' }
+      { image: 'assets/wet-reminder.jpg', videoId: '4QHpOPoJ-Qw', alt: 'Wet Reminder project demo video', style: 'water-cover', label: 'Demo', title: 'A water gun for doomscrolling', detail: 'Watch the project in action.' }
     ]
   }],
   experience: [
     {
-      company: 'Microsoft', period: 'May–August 2026', role: 'Software Engineer Intern',
-      team: 'IDEAS Experimentation Team', art: 'microsoft',
-      summary: 'Built A/B testing scorecards, data pipelines, release guardrails, and analytics for Microsoft 365 and Copilot experiments.',
-      result: 'Actionable verdicts rose from 4% to at least 81% across 40,000+ experiments; decision windows fell from 7+ days to under 3 days.'
+      "company": "Microsoft",
+      "period": "May 2026 – August 2026",
+      "role": "Software Engineer Intern",
+      "team": "IDEAS Experimentation Team",
+      "location": "Redmond, Washington",
+      "art": "microsoft",
+      "coverImage": "assets/microsoft/campus.webp",
+      "stories": [
+        { file: "campus.webp", caption: "Outside the Microsoft office in Redmond." },
+        { file: "coconut-water.webp", caption: "Me and my stash of coconut water." },
+        { file: "desk.webp", caption: "Back at my desk with another carton." },
+        { file: "market.webp", caption: "A sunny afternoon at Pike Place Market." },
+        { file: "baseball.webp", caption: "A home run at the ballpark." },
+        { file: "fireworks.mp4", caption: "Fireworks over the water." },
+        { file: "mountain.webp", caption: "A sunny day up in the mountains." },
+        { file: "flight.mp4", caption: "The skyline from the window seat." }
+      ],
+      "bullets": [
+        "Built A/B testing scorecards with the data science team to evaluate experiment outcomes and inform release decisions across Microsoft 365 applications, Office for the web, and the Microsoft Copilot app.",
+        "Developed scorecard aggregation pipelines using C#, Microsoft Fabric, PySpark, and Spark SQL to consolidate experiment results across applications, incorporating distinct processing requirements for EU and global regions.",
+        "Automated data synchronization using Medallion Architecture in Microsoft Fabric, expanding A/B testing metrics from 18 to 44, simplifying scorecard onboarding, and eliminating manual scheduling.",
+        "Implemented experiment guardrails to recommend or block progression through release rings and provide insights into the expected impact of full deployment.",
+        "Engineered and backtested an automated decision framework that increased actionable experiment verdicts from 4% to at least 81% across 40,000+ experiments, reducing decision windows from 7+ days to under 3 days.",
+        "Independently researched statistical methods with product managers and implemented decision logic using confidence intervals, BH-adjusted q-values, and MDE to detect regressions and reduce experimentation costs by 60%+.",
+        "Contributed to GraphQL APIs consolidating Microsoft 365 experimentation data into a Fabric Lakehouse and a Next.js and React analytics dashboard presenting experiment results to leadership."
+      ]
     },
     {
-      company: 'Geotab', period: 'May 2025–April 2026', role: 'Software Development Intern',
-      team: 'Quasar Team', art: 'geotab',
-      summary: 'Built React and TypeScript telematics interfaces and improved geospatial search for accident investigations.',
-      result: 'Cut worst-case cold-cache search time for a three-day window from 8+ minutes to 69 seconds.'
+      "company": "Geotab",
+      "period": "May 2025 – April 2026",
+      "role": "Software Development Intern",
+      "team": "Quasar Team",
+      "location": "Vancouver, BC",
+      "art": "geotab",
+      "coverImage": null,
+      "bullets": [
+        "Reduced worst-case cold-cache latency for 3-day accident searches from 8+ minutes with timeouts to 69 seconds using PostgreSQL optimization, Geohash filtering, date buffering, and Mercator projection adjustments.",
+        "Contributed to Geohash-based backend indexing that expanded searchable telemetry records from 50,000 to millions, supporting accident investigations filtered by geographic bounding boxes and time windows.",
+        "Developed React and TypeScript interfaces for configuring snow-plow and salt-spreader telematics hardware, including equipment activation and salt application rates.",
+        "Investigated customer-reported issues by querying customer databases and tracing application code, implemented fixes, and personally deployed changes to production.",
+        "Led feature planning for a new municipal winter operations platform, translating customer requirements into Jira epics and tickets and coordinating development across engineering teams.",
+        "Presented biweekly product demos to sales teams, product managers, and municipal stakeholders, incorporating customer feedback into product updates within a Scrum team.",
+        "Contributed to a public-facing road-clearance platform serving municipalities across Canada and the US; built React and TypeScript components with a C# backend and automated tests using Selenium and xUnit.",
+        "Built a GitLab CI/CD pipeline from scratch for winter operations, automating builds, tests, and deployments."
+      ]
     }
   ],
   skills: [
@@ -42,27 +77,5 @@ const profileData = {
     { name: 'ML & libraries', items: ['TensorFlow', 'Keras', 'OpenCV', 'MediaPipe', 'Scikit-learn', 'NumPy', 'Pandas'] },
     { name: 'Testing', items: ['JUnit', 'xUnit', 'Selenium', 'Pytest', 'Playwright', 'Mocha', 'Chai'] },
     { name: 'Developer tools', items: ['Git', 'GitHub', 'Linux', 'Docker', 'Postman', 'Jupyter Notebook'] }
-  ],
-  highlights: [
-    { id: 'intro', label: 'Start here', symbol: '✦', target: 'about', slides: [
-      { eyebrow: 'Hello', title: "I'm Raymond Li.", body: 'Computer Science student at UBC. I build useful systems and occasionally surprising ones.', theme: 'intro' },
-      { eyebrow: 'A little more', title: 'Across the stack.', body: 'Interfaces, data systems, computer vision, and the moments where they meet.', theme: 'intro-two' }
-    ] },
-    { id: 'microsoft', label: 'Microsoft', symbol: 'M', target: 'experience', slides: [
-      { eyebrow: 'Work / 2026', title: 'Microsoft', body: 'Software Engineer Intern on the IDEAS Experimentation Team.', theme: 'microsoft' },
-      { eyebrow: 'A result', title: '4% → 81%+', body: 'Actionable verdicts across 40,000+ experiments after building scorecards and decision guardrails.', theme: 'microsoft-two' }
-    ] },
-    { id: 'geotab', label: 'Geotab', symbol: 'G', target: 'experience', slides: [
-      { eyebrow: 'Work / 2025–26', title: 'Geotab', body: 'Software Development Intern on the Quasar Team in Vancouver.', theme: 'geotab' },
-      { eyebrow: 'A result', title: '8+ min → 69 sec', body: 'Worst-case cold-cache time for a three-day accident-investigation search.', theme: 'geotab-two' }
-    ] },
-    { id: 'builds', label: 'My build', symbol: '◇', target: 'projects', slides: [
-      { eyebrow: 'Project / nwHacks 2026', title: 'Procrastination Deterrent', body: 'Computer vision meets an Arduino-powered consequence.', theme: 'builds' },
-      { eyebrow: 'Watch the demo', title: 'Wet Reminder', body: 'Open the project post to see the demo video and how we built it.', theme: 'builds-two' }
-    ] },
-    { id: 'toolkit', label: 'Toolkit', symbol: '{ }', target: 'skills', slides: [
-      { eyebrow: 'Skills', title: 'Tools for the idea.', body: 'React, TypeScript, Python, data systems, and machine learning libraries.', theme: 'toolkit' },
-      { eyebrow: 'How I use them', title: 'From model to interface.', body: 'I like connecting technical pieces into something a person can actually use.', theme: 'toolkit-two' }
-    ] }
   ]
 };

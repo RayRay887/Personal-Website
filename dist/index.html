@@ -14,7 +14,6 @@
   <header class="topbar">
     <div class="topbar-inner">
       <a class="wordmark" href="./index.html" aria-label="Raymond Li home">raymond<span>.li</span></a>
-      <div class="topbar-right"><a class="topbar-contact" href="mailto:raym.nd.li8@gmail.com">Get in touch</a></div>
     </div>
   </header>
 
@@ -22,13 +21,13 @@
     <section class="profile-header" aria-labelledby="profile-name">
       <div class="profile-photo" role="img" aria-label="Profile photo placeholder"><img class="profile-image" id="profile-image" alt="Raymond Li" hidden></div>
       <div class="profile-main">
-        <div class="profile-title-row"><h1 id="profile-name">raymond.li</h1><span class="status-pill"><span></span> Building things</span><a class="profile-button primary" href="mailto:raym.nd.li8@gmail.com">Email Raymond</a><a class="profile-button" href="https://github.com/RayRay887" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+        <div class="profile-title-row"><h1 id="profile-name">raymond.li</h1><a class="profile-button primary" href="mailto:raym.nd.li8@gmail.com">Email</a><a class="profile-button" href="https://github.com/RayRay887" target="_blank" rel="noopener noreferrer">GitHub</a></div>
         <div class="profile-stats" aria-label="Portfolio summary"><span><strong id="project-count">1</strong> <span id="project-count-label">project</span></span><span><strong id="experience-count">2</strong> internships</span><span><strong id="skills-count">6</strong> skill areas</span></div>
-        <div class="profile-bio"><strong>Raymond Li</strong><span>Software engineer &amp; Computer Science student at UBC</span><p>I build across interfaces, data, and computer vision. Sometimes the result is an Arduino-powered water gun.</p><a href="https://www.linkedin.com/in/raymond-li-b46671206/" target="_blank" rel="noopener noreferrer">LinkedIn profile</a></div>
+        <div class="profile-bio"><strong>Raymond Li</strong><span>Computer Science at UBC &middot; Class of 2028</span><a href="https://www.linkedin.com/in/raymond-li-b46671206/" target="_blank" rel="noopener noreferrer">LinkedIn profile</a></div>
       </div>
     </section>
 
-    <section class="highlights" aria-labelledby="highlights-title"><div class="section-heading"><h2 id="highlights-title">Highlights</h2><p>Tap through the story behind the work</p></div><div class="highlight-list" id="highlight-list"></div></section>
+    <section class="highlights" aria-label="Internship highlights"><div class="highlight-list" id="highlight-list"></div></section>
 
     <section class="portfolio" aria-label="Portfolio sections">
       <div class="tabs" role="tablist" aria-label="Portfolio views">
@@ -37,17 +36,49 @@
         <button type="button" role="tab" aria-selected="false" aria-controls="tab-skills" id="skills-tab" data-tab="skills"><span aria-hidden="true">✳</span> Skills</button>
         <button type="button" role="tab" aria-selected="false" aria-controls="tab-about" id="about-tab" data-tab="about"><span aria-hidden="true">◉</span> About</button>
       </div>
-      <div class="tab-panel" role="tabpanel" id="tab-projects" aria-labelledby="projects-tab"><div class="grid-intro"><div><h2>Things I've built</h2><p>Open the post to watch the demo and read how it works.</p></div><span id="project-list-count">Showing 1 project</span></div><div class="project-grid" id="project-grid"></div></div>
-      <div class="tab-panel" role="tabpanel" id="tab-experience" aria-labelledby="experience-tab" hidden><div class="grid-intro"><div><h2>Where I've worked</h2><p>Two teams, different problems, and a lot learned.</p></div></div><div class="experience-grid" id="experience-grid"></div></div>
-      <div class="tab-panel" role="tabpanel" id="tab-skills" aria-labelledby="skills-tab" hidden><div class="grid-intro"><div><h2>My toolkit</h2><p>Grouped by what I use each tool to do.</p></div></div><div class="skills-grid" id="skills-grid"></div></div>
-      <div class="tab-panel" role="tabpanel" id="tab-about" aria-labelledby="about-tab" hidden><div class="about-panel"><span class="about-decoration" aria-hidden="true">RL</span><div><h2>Hi, I'm Raymond.</h2><p>I'm a Computer Science student at the University of British Columbia, expected to graduate in May 2028. I enjoy building across software, data, and machine learning, from Microsoft 365 experimentation systems to a playful computer vision project at nwHacks.</p><p>Browse the project post for the demo, or explore my work experience and skills above.</p><a class="profile-button primary" href="mailto:raym.nd.li8@gmail.com">Say hello</a></div></div></div>
+      <div class="tab-panel" role="tabpanel" id="tab-projects" aria-labelledby="projects-tab"><div class="project-grid" id="project-grid"></div></div>
+      <div class="tab-panel" role="tabpanel" id="tab-experience" aria-labelledby="experience-tab" hidden><div class="experience-grid" id="experience-grid"></div></div>
+      <div class="tab-panel" role="tabpanel" id="tab-skills" aria-labelledby="skills-tab" hidden><div class="skills-grid" id="skills-grid"></div></div>
+      <div class="tab-panel" role="tabpanel" id="tab-about" aria-labelledby="about-tab" hidden><div class="about-panel">
+        <div><h2>University of British Columbia</h2>
+          <p>BSc in Computer Science &middot; Expected May 2028</p>
+          <p>Vancouver, BC</p>
+        </div>
+      </div></div>
     </section>
   </main>
 
-  <footer class="footer"><span>Raymond Li · Vancouver, BC</span><span>Built with curiosity</span></footer>
+  <footer class="footer"><span>Raymond Li · Vancouver, BC</span></footer>
 
-  <dialog class="story-dialog" id="story-dialog" aria-label="Highlight reel"><div class="story-shell"><div class="story-progress" id="story-progress"></div><div class="story-top"><div class="story-person"><span class="story-mini-avatar"></span><div><strong>raymond.li</strong><small id="story-highlight-name">Highlight</small></div></div><button type="button" class="story-close" id="story-close" aria-label="Close highlight">×</button></div><div class="story-body" id="story-body"></div><button type="button" class="story-side story-prev" id="story-prev" aria-label="Previous story"><span>‹</span></button><button type="button" class="story-side story-next" id="story-next" aria-label="Next story"><span>›</span></button><div class="story-bottom"><span id="story-count">1 / 2</span><button type="button" id="story-more">View section <span aria-hidden="true">↗</span></button></div></div></dialog>
+  <dialog id="reel" aria-labelledby="reel-name">
+    <div class="reel-shell">
+      <div id="reel-media"></div>
+      <header class="reel-header">
+        <div id="reel-progress" aria-hidden="true"></div>
+        <div class="reel-controls">
+          <strong id="reel-name"></strong>
+          <button id="reel-pause" type="button" aria-label="Pause story">II</button>
+          <button id="reel-close" type="button" aria-label="Close story">&times;</button>
+        </div>
+      </header>
+      <button type="button" id="reel-prev" aria-label="Previous story"></button>
+      <button type="button" id="reel-next" aria-label="Next story"></button>
+      <p id="reel-caption" aria-live="polite"></p>
+    </div>
+  </dialog>
 
-  <dialog class="post-dialog" id="post-dialog" aria-labelledby="post-title"><div class="post-shell"><div class="post-media" id="post-media" role="region" aria-label="Project media"><div class="carousel-stage" id="carousel-stage" aria-live="polite" aria-atomic="true"></div><button class="carousel-arrow carousel-prev" type="button" id="post-prev" aria-label="Previous slide">‹</button><button class="carousel-arrow carousel-next" type="button" id="post-next" aria-label="Next slide">›</button><div class="carousel-footer"><span class="carousel-count" id="post-count">1 / 1</span><div class="carousel-dots" id="post-dots" aria-label="Choose a slide"></div></div></div><div class="post-copy"><div class="post-top"><span class="post-avatar"></span><strong>raymond.li</strong><button type="button" id="post-close" aria-label="Close project">×</button></div><div class="post-scroll"><span class="post-kicker" id="post-kicker"></span><h2 id="post-title"></h2><p class="post-caption" id="post-caption"></p><div class="post-links" id="post-links"></div><h3>How it works</h3><p id="post-story"></p><h3>Result</h3><p id="post-result"></p><h3>Built with</h3><div class="post-tech" id="post-tech"></div></div><div class="post-foot" id="post-foot"></div></div></div></dialog>
+  <dialog class="job-dialog" id="job-dialog" aria-labelledby="job-title">
+    <header class="job-heading">
+      <div>
+        <h2 id="job-title"></h2>
+        <p id="job-role"></p>
+        <p id="job-period"></p>
+      </div>
+      <button type="button" id="job-close" aria-label="Close experience" autofocus>&times;</button>
+    </header>
+    <ul id="job-bullets" tabindex="0" aria-label="Responsibilities and results"></ul>
+  </dialog>
+
+  <dialog class="post-dialog" id="post-dialog" aria-labelledby="post-title"><div class="post-shell"><div class="post-media" id="post-media" role="region" aria-label="Project media"><div class="carousel-stage" id="carousel-stage" aria-live="polite" aria-atomic="true"></div><button class="carousel-arrow carousel-prev" type="button" id="post-prev" aria-label="Previous slide">‹</button><button class="carousel-arrow carousel-next" type="button" id="post-next" aria-label="Next slide">›</button><div class="carousel-footer"><span class="carousel-count" id="post-count">1 / 1</span><div class="carousel-dots" id="post-dots" aria-label="Choose a slide"></div></div></div><div class="post-copy"><div class="post-top"><span class="post-avatar"></span><strong>raymond.li</strong><button type="button" id="post-close" aria-label="Close project">×</button></div><div class="post-scroll"><span class="post-kicker" id="post-kicker"></span><h2 id="post-title"></h2><p class="post-caption" id="post-caption"></p><div class="post-links" id="post-links"></div><h3>How it works</h3><p id="post-story"></p><h3>Result</h3><p id="post-result"></p><h3>Built with</h3><div class="post-tech" id="post-tech"></div></div></div></div></dialog>
 </body>
 </html>
