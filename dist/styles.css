@@ -349,3 +349,13 @@ body.dialog-open{overflow:hidden}
 /* Align highlights with the page content and invalidate cached layout rules. */
 .highlights { padding-left: 0 !important; padding-right: 0 !important; }
 .highlights .highlight-list { justify-content: flex-start !important; margin-left: 0 !important; width: 100%; }
+
+/* Center the story row beneath the profile portrait. */
+.highlights { width: max-content; padding: 0 0 24px !important; margin-left: calc((180px - 234px) / 2); }
+.highlights .highlight-list { width: max-content; justify-content: flex-start !important; }
+@media (min-width: 601px) and (max-width: 850px) {
+  .highlights { margin-left: calc((146px - 194px) / 2); }
+}
+@media (max-width: 600px) {
+  .highlights { width: max-content; margin-inline: auto; padding-bottom: 20px !important; }
+}
