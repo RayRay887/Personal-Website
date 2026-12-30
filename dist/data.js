@@ -3,7 +3,7 @@ const profileData = {
   profilePhoto: 'assets/raymond.jpg',
   projects: [{
     id: 'procrastination-deterrent',
-    title: 'Wet Reminder',
+    title: 'Wet Reminder - nwHacks 2026',
     year: '2026',
     type: 'Computer vision · Hardware',
     art: 'water',

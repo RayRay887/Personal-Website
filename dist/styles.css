@@ -286,7 +286,7 @@ body.dialog-open{overflow:hidden}
   border: 0;
 }
 .profile-stats strong { display: inline; }
-.highlight-list { justify-content: center; }
+.highlight-list { justify-content: flex-start; }
 .about-panel { display: flex; gap: 28px; align-items: center; padding: 24px; }
 .ubc-crest {
   display: block;
