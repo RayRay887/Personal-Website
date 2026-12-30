@@ -344,3 +344,8 @@ body.dialog-open{overflow:hidden}
   .profile-actions { gap: 4px; }
   .profile-actions .profile-button { padding: 8px; }
 }
+
+
+/* Align highlights with the page content and invalidate cached layout rules. */
+.highlights { padding-left: 0 !important; padding-right: 0 !important; }
+.highlights .highlight-list { justify-content: flex-start !important; margin-left: 0 !important; width: 100%; }
